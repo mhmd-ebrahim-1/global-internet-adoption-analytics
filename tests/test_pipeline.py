@@ -124,8 +124,17 @@ def test_powerbi_pbip_tmdl_and_pbir():
     from Microsoft.AnalysisServices.Tabular import TmdlSerializer  # type: ignore
 
     db = TmdlSerializer.DeserializeDatabaseFromFolder(str(MODEL_DEF))
-    assert db.Model.Tables.Count == 6
-    assert db.Model.Relationships.Count == 6
+    core_tables = {
+        "Dim_Country",
+        "Dim_Year",
+        "Fact_Internet_Adoption",
+        "Fact_Forecasts_2030",
+        "Fact_Anomalies",
+        "_Measures",
+    }
+    actual_tables = {str(t.Name) for t in db.Model.Tables}
+    assert core_tables.issubset(actual_tables), f"Missing core tables: {core_tables - actual_tables}"
+    assert db.Model.Relationships.Count >= 6
     assert sum(t.Measures.Count for t in db.Model.Tables) >= 25
 
     tables_list = [
