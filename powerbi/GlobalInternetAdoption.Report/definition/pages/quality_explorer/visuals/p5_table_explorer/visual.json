@@ -1,0 +1,222 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "p5_table_explorer",
+  "position": {
+    "x": 16,
+    "y": 444,
+    "z": 11,
+    "height": 260,
+    "width": 1248,
+    "tabOrder": 11
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "country_short"
+                }
+              },
+              "queryRef": "Dim_Country.country_short",
+              "nativeQueryRef": "country_short",
+              "displayName": "Economy"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "region"
+                }
+              },
+              "queryRef": "Dim_Country.region",
+              "nativeQueryRef": "region",
+              "displayName": "Region"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "archetype"
+                }
+              },
+              "queryRef": "Dim_Country.archetype",
+              "nativeQueryRef": "archetype",
+              "displayName": "Archetype"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "latest_year"
+                }
+              },
+              "queryRef": "Dim_Country.latest_year",
+              "nativeQueryRef": "latest_year",
+              "displayName": "Latest Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "latest_pct"
+                }
+              },
+              "queryRef": "Dim_Country.latest_pct",
+              "nativeQueryRef": "latest_pct",
+              "displayName": "Latest %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "total_gain_pp"
+                }
+              },
+              "queryRef": "Dim_Country.total_gain_pp",
+              "nativeQueryRef": "total_gain_pp",
+              "displayName": "Gain (pp)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "covid_velocity_pp_yr"
+                }
+              },
+              "queryRef": "Dim_Country.covid_velocity_pp_yr",
+              "nativeQueryRef": "covid_velocity_pp_yr",
+              "displayName": "COVID pp/yr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "forecast_2030_pct"
+                }
+              },
+              "queryRef": "Dim_Country.forecast_2030_pct",
+              "nativeQueryRef": "forecast_2030_pct",
+              "displayName": "2030 Fcst %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "years_reported"
+                }
+              },
+              "queryRef": "Dim_Country.years_reported",
+              "nativeQueryRef": "years_reported",
+              "displayName": "Years"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "completeness_pct"
+                }
+              },
+              "queryRef": "Dim_Country.completeness_pct",
+              "nativeQueryRef": "completeness_pct",
+              "displayName": "Complete %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Complete 210-Economy Explorer'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

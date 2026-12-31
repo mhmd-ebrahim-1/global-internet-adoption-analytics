@@ -1,0 +1,158 @@
+table _Measures
+	lineageTag: db4af025-f26d-4573-8891-a183ed24fb46
+
+	measure 'Economies Count' = DISTINCTCOUNT(Dim_Country[country_code])
+		formatString: #,##0
+		displayFolder: 01 Core KPIs
+		lineageTag: b4bc040f-dade-4a44-9851-c53703e86967
+
+	measure 'Observations Count' = COUNTROWS(Fact_Internet_Adoption)
+		formatString: #,##0
+		displayFolder: 05 Data Quality
+		lineageTag: 55445fbc-089f-4bc5-a187-b279b8a25986
+
+	measure 'Reporting Countries' = DISTINCTCOUNT(Fact_Internet_Adoption[country_code])
+		formatString: #,##0
+		displayFolder: 05 Data Quality
+		lineageTag: 4b4fd7f5-ff4e-4651-a0af-98e9779a0ed2
+
+	measure 'Avg Adoption (%)' = AVERAGE(Fact_Internet_Adoption[internet_users_pct])
+		formatString: 0.0"%"
+		displayFolder: 01 Core KPIs
+		lineageTag: f0c7e133-7700-47ba-957b-b21f51be5ba4
+
+	measure 'Median Adoption (%)' = MEDIAN(Fact_Internet_Adoption[internet_users_pct])
+		formatString: 0.0"%"
+		displayFolder: 01 Core KPIs
+		lineageTag: 647196b0-4d66-45d7-88a4-c8bf1e36fabe
+
+	measure 'Min Adoption (%)' = MIN(Fact_Internet_Adoption[internet_users_pct])
+		formatString: 0.0"%"
+		displayFolder: 01 Core KPIs
+		lineageTag: 18b5bb01-793a-45ce-817a-bbd1849ba85c
+
+	measure 'Max Adoption (%)' = MAX(Fact_Internet_Adoption[internet_users_pct])
+		formatString: 0.0"%"
+		displayFolder: 01 Core KPIs
+		lineageTag: df0c4e78-6ee1-40bf-882e-d9eb1fe131a4
+
+	measure 'Balanced Panel Avg (%)' = CALCULATE(AVERAGE(Fact_Internet_Adoption[internet_users_pct]), Dim_Country[balanced_panel] = 1)
+		formatString: 0.0"%"
+		displayFolder: 01 Core KPIs
+		lineageTag: 1f8aeb66-f540-4101-8ac2-8f20bb338a8a
+
+	measure 'Latest Avg Adoption (%)' = AVERAGE(Dim_Country[latest_pct])
+		formatString: 0.0"%"
+		displayFolder: 01 Core KPIs
+		lineageTag: 31876bd6-e0fc-4b34-8963-b05b6e39bd0e
+
+	measure 'Latest Median Adoption (%)' = MEDIAN(Dim_Country[latest_pct])
+		formatString: 0.0"%"
+		displayFolder: 01 Core KPIs
+		lineageTag: 90b39ee5-5bd1-49ff-83ce-b90013138650
+
+	measure 'Baseline 2000 Avg (%)' = AVERAGE(Dim_Country[baseline_2000_pct])
+		formatString: 0.0"%"
+		displayFolder: 02 Growth & Convergence
+		lineageTag: 578a0612-e2ee-4b1b-8ece-5e2f7e08b5d3
+
+	measure 'Avg 25-Yr Gain (pp)' = AVERAGE(Dim_Country[total_gain_pp])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 02 Growth & Convergence
+		lineageTag: dc176cb4-8d93-4005-9d07-2b8da3c3b4aa
+
+	measure 'Median 25-Yr Gain (pp)' = MEDIAN(Dim_Country[total_gain_pp])
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 02 Growth & Convergence
+		lineageTag: fe76e5a7-e3a4-4c26-a743-8210fa200ad7
+
+	measure 'YoY Change (pp)' = AVERAGE(Fact_Internet_Adoption[yoy_change_pp])
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02 Growth & Convergence
+		lineageTag: 2948a0ec-1ba7-4faa-8509-e741e5dd91ec
+
+	measure 'P10 Adoption (%)' = PERCENTILEX.INC(VALUES(Fact_Internet_Adoption[country_code]), CALCULATE(AVERAGE(Fact_Internet_Adoption[internet_users_pct])), 0.10)
+		formatString: 0.0"%"
+		displayFolder: 02 Growth & Convergence
+		lineageTag: 9cc58ad2-bf30-44e2-8686-c19e486e4e01
+
+	measure 'P90 Adoption (%)' = PERCENTILEX.INC(VALUES(Fact_Internet_Adoption[country_code]), CALCULATE(AVERAGE(Fact_Internet_Adoption[internet_users_pct])), 0.90)
+		formatString: 0.0"%"
+		displayFolder: 02 Growth & Convergence
+		lineageTag: 2bcc5125-0aaf-4db7-8327-6bd479d0cd07
+
+	measure 'Digital Divide P90-P10 (pp)' = [P90 Adoption (%)] - [P10 Adoption (%)]
+		formatString: 0.0
+		displayFolder: 02 Growth & Convergence
+		lineageTag: 2f0bad66-955e-40f2-be15-67ad704d9f54
+
+	measure 'Avg COVID Velocity (pp/yr)' = AVERAGE(Dim_Country[covid_velocity_pp_yr])
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02 Growth & Convergence
+		lineageTag: 4b3d8156-ea84-469a-9744-badd295b22bf
+
+	measure 'Avg Pre-COVID Velocity (pp/yr)' = AVERAGE(Dim_Country[pre_covid_velocity_pp_yr])
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02 Growth & Convergence
+		lineageTag: e03f1906-074e-4669-9e75-d7901666c2ec
+
+	measure 'COVID Acceleration (pp/yr)' = [Avg COVID Velocity (pp/yr)] - [Avg Pre-COVID Velocity (pp/yr)]
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 02 Growth & Convergence
+		lineageTag: f1b5e9fc-ea0b-40c4-aad9-0c6065fc61ff
+
+	measure 'Forecast Avg (%)' = AVERAGE(Fact_Forecasts_2030[forecast_pct])
+		formatString: 0.0"%"
+		displayFolder: 03 Forecasting 2025-2030
+		lineageTag: 544d059b-0957-40ec-9dc9-ca4f5ec0b58a
+
+	measure 'Forecast 2030 Avg (%)' = AVERAGE(Dim_Country[forecast_2030_pct])
+		formatString: 0.0"%"
+		displayFolder: 03 Forecasting 2025-2030
+		lineageTag: ac2710b0-d970-4f42-8092-0e8b486a2dc8
+
+	measure 'Actual + Forecast (%)' = COALESCE([Avg Adoption (%)], [Forecast Avg (%)])
+		formatString: 0.0"%"
+		displayFolder: 03 Forecasting 2025-2030
+		lineageTag: a59327e9-6fc1-425e-bbf9-548071258a1c
+
+	measure 'Projected Gain to 2030 (pp)' = [Forecast 2030 Avg (%)] - [Latest Avg Adoption (%)]
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 03 Forecasting 2025-2030
+		lineageTag: 85c00766-4ef1-4a60-a544-6d57bb66cf92
+
+	measure 'Arab World Avg (%)' = CALCULATE([Latest Avg Adoption (%)], Dim_Country[is_arab_world] = 1)
+		formatString: 0.0"%"
+		displayFolder: 04 MENA & Arab World
+		lineageTag: dc7f5fbf-c3ca-473e-879d-fe9e3f4ac153
+
+	measure 'Data Completeness (%)' = DIVIDE(COUNTROWS(Fact_Internet_Adoption), DISTINCTCOUNT(Dim_Country[country_code]) * 25, 0) * 100
+		formatString: 0.0"%"
+		displayFolder: 05 Data Quality
+		lineageTag: 07ccb157-812c-4a9a-843d-ed16af3031a4
+
+	measure 'Stale Economies (<2024)' = CALCULATE(DISTINCTCOUNT(Dim_Country[country_code]), Dim_Country[is_stale] = 1)
+		formatString: #,##0
+		displayFolder: 05 Data Quality
+		lineageTag: 1501e28e-3e8e-4939-8806-7fc47293817c
+
+	measure 'Anomaly Events' = COUNTROWS(Fact_Anomalies)
+		formatString: #,##0
+		displayFolder: 05 Data Quality
+		lineageTag: 25d29e03-776c-449d-ad3d-369bcb2607de
+
+	measure 'Tier Status Color' = SWITCH(TRUE(), [Latest Avg Adoption (%)] >= 80, "#0F5C6E", [Latest Avg Adoption (%)] >= 50, "#2E7D6B", [Latest Avg Adoption (%)] >= 20, "#D98A2B", "#C84B31")
+		displayFolder: 06 Formatting
+		lineageTag: c56cf7af-a649-4983-8c1f-3d6527678444
+
+	column Placeholder
+		dataType: int64
+		isHidden
+		lineageTag: ad8d00f6-d846-4af6-86af-d16ae6764761
+		summarizeBy: none
+		sourceColumn: [Placeholder]
+
+	partition _Measures = calculated
+		mode: import
+		source = DATATABLE("Placeholder", INTEGER, {{1}})
+

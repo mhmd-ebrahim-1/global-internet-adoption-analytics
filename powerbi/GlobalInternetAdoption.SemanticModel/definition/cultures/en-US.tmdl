@@ -1,0 +1,263 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "dim_country.country_short": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "country_short"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Economy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.arab_subregion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "arab_subregion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Subregion": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.baseline_2000_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "baseline_2000_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2000 %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.latest_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "latest_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Latest %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.total_gain_pp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "total_gain_pp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gain (pp)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.forecast_2030_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "forecast_2030_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2030 Fcst %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.archetype": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "archetype"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Archetype": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Region": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.latest_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "latest_year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Latest Year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.covid_velocity_pp_yr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "covid_velocity_pp_yr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "COVID pp/yr": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.years_reported": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "years_reported"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Years": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_country.completeness_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Country",
+			          "ConceptualProperty": "completeness_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Complete %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

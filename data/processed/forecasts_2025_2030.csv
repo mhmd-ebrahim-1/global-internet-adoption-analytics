@@ -1,0 +1,61 @@
+entity_type,entity_name,year,forecast_pct,lower_90_pct,upper_90_pct,model_used,fit_r2
+Global,Global (All Reported),2025,75.49,73.67,77.32,logistic_s_curve,0.9974
+Global,Global (All Reported),2026,77.26,75.35,79.17,logistic_s_curve,0.9974
+Global,Global (All Reported),2027,78.86,76.87,80.84,logistic_s_curve,0.9974
+Global,Global (All Reported),2028,80.3,78.24,82.36,logistic_s_curve,0.9974
+Global,Global (All Reported),2029,81.6,79.46,83.73,logistic_s_curve,0.9974
+Global,Global (All Reported),2030,82.76,80.55,84.96,logistic_s_curve,0.9974
+Global,Global (Balanced Panel),2025,75.1,73.37,76.82,logistic_s_curve,0.9978
+Global,Global (Balanced Panel),2026,76.67,74.87,78.47,logistic_s_curve,0.9978
+Global,Global (Balanced Panel),2027,78.08,76.2,79.95,logistic_s_curve,0.9978
+Global,Global (Balanced Panel),2028,79.33,77.39,81.28,logistic_s_curve,0.9978
+Global,Global (Balanced Panel),2029,80.45,78.43,82.46,logistic_s_curve,0.9978
+Global,Global (Balanced Panel),2030,81.44,79.35,83.52,logistic_s_curve,0.9978
+Region,North America,2025,94.05,91.7,96.4,logistic_s_curve,0.9908
+Region,North America,2026,94.28,91.82,96.73,logistic_s_curve,0.9908
+Region,North America,2027,94.47,91.91,97.02,logistic_s_curve,0.9908
+Region,North America,2028,94.63,91.97,97.28,logistic_s_curve,0.9908
+Region,North America,2029,94.76,92.02,97.51,logistic_s_curve,0.9908
+Region,North America,2030,94.88,92.05,97.71,logistic_s_curve,0.9908
+Region,Europe & Central Asia,2025,89.78,86.74,92.82,logistic_s_curve,0.9938
+Region,Europe & Central Asia,2026,90.51,87.33,93.69,logistic_s_curve,0.9938
+Region,Europe & Central Asia,2027,91.14,87.83,94.45,logistic_s_curve,0.9938
+Region,Europe & Central Asia,2028,91.68,88.25,95.11,logistic_s_curve,0.9938
+Region,Europe & Central Asia,2029,92.15,88.59,95.7,logistic_s_curve,0.9938
+Region,Europe & Central Asia,2030,92.54,88.87,96.22,logistic_s_curve,0.9938
+Region,Middle East & North Africa,2025,91.57,88.61,94.52,logistic_s_curve,0.9966
+Region,Middle East & North Africa,2026,92.99,89.9,96.07,logistic_s_curve,0.9966
+Region,Middle East & North Africa,2027,94.18,90.96,97.39,logistic_s_curve,0.9966
+Region,Middle East & North Africa,2028,95.17,91.84,98.5,logistic_s_curve,0.9966
+Region,Middle East & North Africa,2029,95.99,92.54,99.45,logistic_s_curve,0.9966
+Region,Middle East & North Africa,2030,96.68,93.11,100.0,logistic_s_curve,0.9966
+Region,Latin America & Caribbean,2025,78.0,75.97,80.04,logistic_s_curve,0.9975
+Region,Latin America & Caribbean,2026,79.12,77.0,81.25,logistic_s_curve,0.9975
+Region,Latin America & Caribbean,2027,80.08,77.86,82.29,logistic_s_curve,0.9975
+Region,Latin America & Caribbean,2028,80.89,78.59,83.18,logistic_s_curve,0.9975
+Region,Latin America & Caribbean,2029,81.57,79.19,83.95,logistic_s_curve,0.9975
+Region,Latin America & Caribbean,2030,82.15,79.69,84.6,logistic_s_curve,0.9975
+Region,East Asia & Pacific,2025,79.65,76.18,83.11,logistic_s_curve,0.9914
+Region,East Asia & Pacific,2026,81.81,78.19,85.42,logistic_s_curve,0.9914
+Region,East Asia & Pacific,2027,83.79,80.02,87.55,logistic_s_curve,0.9914
+Region,East Asia & Pacific,2028,85.59,81.68,89.49,logistic_s_curve,0.9914
+Region,East Asia & Pacific,2029,87.22,83.18,91.26,logistic_s_curve,0.9914
+Region,East Asia & Pacific,2030,88.69,84.52,92.87,logistic_s_curve,0.9914
+Region,South Asia,2025,63.22,61.49,64.94,logistic_s_curve,0.9976
+Region,South Asia,2026,66.06,64.26,67.86,logistic_s_curve,0.9976
+Region,South Asia,2027,68.52,66.64,70.39,logistic_s_curve,0.9976
+Region,South Asia,2028,70.61,68.66,72.55,logistic_s_curve,0.9976
+Region,South Asia,2029,72.37,70.35,74.38,logistic_s_curve,0.9976
+Region,South Asia,2030,73.83,71.75,75.91,logistic_s_curve,0.9976
+Region,Sub-Saharan Africa,2025,44.22,42.5,45.95,logistic_s_curve,0.998
+Region,Sub-Saharan Africa,2026,45.96,44.16,47.76,logistic_s_curve,0.998
+Region,Sub-Saharan Africa,2027,47.44,45.57,49.32,logistic_s_curve,0.998
+Region,Sub-Saharan Africa,2028,48.7,46.75,50.64,logistic_s_curve,0.998
+Region,Sub-Saharan Africa,2029,49.74,47.73,51.76,logistic_s_curve,0.998
+Region,Sub-Saharan Africa,2030,50.61,48.53,52.69,logistic_s_curve,0.998
+Spotlight,Arab World,2025,82.66,78.94,86.38,logistic_s_curve,0.9936
+Spotlight,Arab World,2026,84.08,80.19,87.96,logistic_s_curve,0.9936
+Spotlight,Arab World,2027,85.27,81.22,89.31,logistic_s_curve,0.9936
+Spotlight,Arab World,2028,86.25,82.06,90.45,logistic_s_curve,0.9936
+Spotlight,Arab World,2029,87.07,82.73,91.41,logistic_s_curve,0.9936
+Spotlight,Arab World,2030,87.74,83.26,92.23,logistic_s_curve,0.9936

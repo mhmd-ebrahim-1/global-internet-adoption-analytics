@@ -1,0 +1,1991 @@
+{
+  "global_annual_trend": [
+    {
+      "year": 2000,
+      "n_all": 196,
+      "mean_all_pct": 8.73,
+      "n_balanced": 173,
+      "mean_balanced_pct": 8.37,
+      "min_pct": 0.0,
+      "max_pct": 52.0
+    },
+    {
+      "year": 2001,
+      "n_all": 199,
+      "mean_all_pct": 10.65,
+      "n_balanced": 171,
+      "mean_balanced_pct": 10.53,
+      "min_pct": 0.0,
+      "max_pct": 64.0
+    },
+    {
+      "year": 2002,
+      "n_all": 202,
+      "mean_all_pct": 13.62,
+      "n_balanced": 172,
+      "mean_balanced_pct": 13.58,
+      "min_pct": 0.0,
+      "max_pct": 79.12
+    },
+    {
+      "year": 2003,
+      "n_all": 195,
+      "mean_all_pct": 16.19,
+      "n_balanced": 168,
+      "mean_balanced_pct": 16.14,
+      "min_pct": 0.0,
+      "max_pct": 83.14
+    },
+    {
+      "year": 2004,
+      "n_all": 198,
+      "mean_all_pct": 18.61,
+      "n_balanced": 169,
+      "mean_balanced_pct": 18.61,
+      "min_pct": 0.0,
+      "max_pct": 83.89
+    },
+    {
+      "year": 2005,
+      "n_all": 199,
+      "mean_all_pct": 20.69,
+      "n_balanced": 172,
+      "mean_balanced_pct": 20.76,
+      "min_pct": 0.07,
+      "max_pct": 87.0
+    },
+    {
+      "year": 2006,
+      "n_all": 200,
+      "mean_all_pct": 23.31,
+      "n_balanced": 172,
+      "mean_balanced_pct": 23.34,
+      "min_pct": 0.18,
+      "max_pct": 89.51
+    },
+    {
+      "year": 2007,
+      "n_all": 203,
+      "mean_all_pct": 25.72,
+      "n_balanced": 173,
+      "mean_balanced_pct": 26.01,
+      "min_pct": 0.22,
+      "max_pct": 90.6
+    },
+    {
+      "year": 2008,
+      "n_all": 202,
+      "mean_all_pct": 28.54,
+      "n_balanced": 173,
+      "mean_balanced_pct": 28.68,
+      "min_pct": 0.22,
+      "max_pct": 91.0
+    },
+    {
+      "year": 2009,
+      "n_all": 202,
+      "mean_all_pct": 31.27,
+      "n_balanced": 172,
+      "mean_balanced_pct": 31.45,
+      "min_pct": 0.22,
+      "max_pct": 93.0
+    },
+    {
+      "year": 2010,
+      "n_all": 201,
+      "mean_all_pct": 34.35,
+      "n_balanced": 172,
+      "mean_balanced_pct": 34.87,
+      "min_pct": 0.25,
+      "max_pct": 93.39
+    },
+    {
+      "year": 2011,
+      "n_all": 204,
+      "mean_all_pct": 37.09,
+      "n_balanced": 173,
+      "mean_balanced_pct": 37.53,
+      "min_pct": 0.7,
+      "max_pct": 94.82
+    },
+    {
+      "year": 2012,
+      "n_all": 203,
+      "mean_all_pct": 39.63,
+      "n_balanced": 173,
+      "mean_balanced_pct": 40.27,
+      "min_pct": 0.8,
+      "max_pct": 96.21
+    },
+    {
+      "year": 2013,
+      "n_all": 201,
+      "mean_all_pct": 42.19,
+      "n_balanced": 173,
+      "mean_balanced_pct": 42.95,
+      "min_pct": 0.9,
+      "max_pct": 96.55
+    },
+    {
+      "year": 2014,
+      "n_all": 201,
+      "mean_all_pct": 45.2,
+      "n_balanced": 173,
+      "mean_balanced_pct": 45.86,
+      "min_pct": 0.99,
+      "max_pct": 98.16
+    },
+    {
+      "year": 2015,
+      "n_all": 201,
+      "mean_all_pct": 47.86,
+      "n_balanced": 173,
+      "mean_balanced_pct": 48.69,
+      "min_pct": 1.08,
+      "max_pct": 98.32
+    },
+    {
+      "year": 2016,
+      "n_all": 203,
+      "mean_all_pct": 51.48,
+      "n_balanced": 173,
+      "mean_balanced_pct": 52.01,
+      "min_pct": 1.18,
+      "max_pct": 98.24
+    },
+    {
+      "year": 2017,
+      "n_all": 200,
+      "mean_all_pct": 55.44,
+      "n_balanced": 170,
+      "mean_balanced_pct": 55.67,
+      "min_pct": 2.5,
+      "max_pct": 99.55
+    },
+    {
+      "year": 2018,
+      "n_all": 182,
+      "mean_all_pct": 57.0,
+      "n_balanced": 167,
+      "mean_balanced_pct": 58.49,
+      "min_pct": 4.02,
+      "max_pct": 99.65
+    },
+    {
+      "year": 2019,
+      "n_all": 188,
+      "mean_all_pct": 59.99,
+      "n_balanced": 173,
+      "mean_balanced_pct": 61.24,
+      "min_pct": 2.73,
+      "max_pct": 99.7
+    },
+    {
+      "year": 2020,
+      "n_all": 183,
+      "mean_all_pct": 64.38,
+      "n_balanced": 172,
+      "mean_balanced_pct": 65.19,
+      "min_pct": 6.43,
+      "max_pct": 100.0
+    },
+    {
+      "year": 2021,
+      "n_all": 179,
+      "mean_all_pct": 68.25,
+      "n_balanced": 171,
+      "mean_balanced_pct": 68.36,
+      "min_pct": 6.78,
+      "max_pct": 100.0
+    },
+    {
+      "year": 2022,
+      "n_all": 182,
+      "mean_all_pct": 70.3,
+      "n_balanced": 172,
+      "mean_balanced_pct": 70.14,
+      "min_pct": 7.14,
+      "max_pct": 100.0
+    },
+    {
+      "year": 2023,
+      "n_all": 180,
+      "mean_all_pct": 71.93,
+      "n_balanced": 171,
+      "mean_balanced_pct": 71.57,
+      "min_pct": 7.17,
+      "max_pct": 100.0
+    },
+    {
+      "year": 2024,
+      "n_all": 181,
+      "mean_all_pct": 72.89,
+      "n_balanced": 173,
+      "mean_balanced_pct": 72.82,
+      "min_pct": 8.6,
+      "max_pct": 100.0
+    }
+  ],
+  "regional_snapshot_2024": [
+    {
+      "region": "North America",
+      "n_countries": 2,
+      "mean_2024_pct": 94.52,
+      "gain_2000_2024_pp": 48.74,
+      "min_pct": 94.35,
+      "max_pct": 94.69,
+      "region_rank": 1
+    },
+    {
+      "region": "Europe & Central Asia",
+      "n_countries": 51,
+      "mean_2024_pct": 90.82,
+      "gain_2000_2024_pp": 73.7,
+      "min_pct": 55.79,
+      "max_pct": 99.77,
+      "region_rank": 2
+    },
+    {
+      "region": "Middle East & North Africa",
+      "n_countries": 18,
+      "mean_2024_pct": 88.07,
+      "gain_2000_2024_pp": 83.12,
+      "min_pct": 65.3,
+      "max_pct": 100.0,
+      "region_rank": 3
+    },
+    {
+      "region": "East Asia & Pacific",
+      "n_countries": 26,
+      "mean_2024_pct": 77.9,
+      "gain_2000_2024_pp": 66.83,
+      "min_pct": 18.81,
+      "max_pct": 98.02,
+      "region_rank": 4
+    },
+    {
+      "region": "Latin America & Caribbean",
+      "n_countries": 32,
+      "mean_2024_pct": 77.57,
+      "gain_2000_2024_pp": 72.56,
+      "min_pct": 47.86,
+      "max_pct": 95.59,
+      "region_rank": 5
+    },
+    {
+      "region": "South Asia",
+      "n_countries": 8,
+      "mean_2024_pct": 58.06,
+      "gain_2000_2024_pp": 57.38,
+      "min_pct": 16.09,
+      "max_pct": 91.28,
+      "region_rank": 6
+    },
+    {
+      "region": "Sub-Saharan Africa",
+      "n_countries": 44,
+      "mean_2024_pct": 41.26,
+      "gain_2000_2024_pp": 40.41,
+      "min_pct": 8.6,
+      "max_pct": 87.82,
+      "region_rank": 7
+    }
+  ],
+  "top_and_bottom_15_latest": [
+    {
+      "group_type": "TOP_15",
+      "country_code": "ARE",
+      "country_short": "UAE",
+      "region": "Middle East & North Africa",
+      "latest_year": 2024,
+      "latest_pct": 100.0,
+      "rank_num": 1
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "BHR",
+      "country_short": "Bahrain",
+      "region": "Middle East & North Africa",
+      "latest_year": 2024,
+      "latest_pct": 100.0,
+      "rank_num": 1
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "SAU",
+      "country_short": "Saudi Arabia",
+      "region": "Middle East & North Africa",
+      "latest_year": 2024,
+      "latest_pct": 100.0,
+      "rank_num": 1
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "DNK",
+      "country_short": "Denmark",
+      "region": "Europe & Central Asia",
+      "latest_year": 2024,
+      "latest_pct": 99.77,
+      "rank_num": 4
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "KWT",
+      "country_short": "Kuwait",
+      "region": "Middle East & North Africa",
+      "latest_year": 2024,
+      "latest_pct": 99.75,
+      "rank_num": 5
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "MCO",
+      "country_short": "Monaco",
+      "region": "Europe & Central Asia",
+      "latest_year": 2024,
+      "latest_pct": 99.04,
+      "rank_num": 6
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "NOR",
+      "country_short": "Norway",
+      "region": "Europe & Central Asia",
+      "latest_year": 2024,
+      "latest_pct": 99.0,
+      "rank_num": 7
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "LUX",
+      "country_short": "Luxembourg",
+      "region": "Europe & Central Asia",
+      "latest_year": 2024,
+      "latest_pct": 98.76,
+      "rank_num": 8
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "BMU",
+      "country_short": "Bermuda",
+      "region": "North America",
+      "latest_year": 2017,
+      "latest_pct": 98.37,
+      "rank_num": 9
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "LIE",
+      "country_short": "Liechtenstein",
+      "region": "Europe & Central Asia",
+      "latest_year": 2024,
+      "latest_pct": 98.26,
+      "rank_num": 10
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "ISL",
+      "country_short": "Iceland",
+      "region": "Europe & Central Asia",
+      "latest_year": 2024,
+      "latest_pct": 98.21,
+      "rank_num": 11
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "QAT",
+      "country_short": "Qatar",
+      "region": "Middle East & North Africa",
+      "latest_year": 2024,
+      "latest_pct": 98.09,
+      "rank_num": 12
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "MYS",
+      "country_short": "Malaysia",
+      "region": "East Asia & Pacific",
+      "latest_year": 2024,
+      "latest_pct": 98.02,
+      "rank_num": 13
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "KOR",
+      "country_short": "South Korea",
+      "region": "East Asia & Pacific",
+      "latest_year": 2024,
+      "latest_pct": 97.9,
+      "rank_num": 14
+    },
+    {
+      "group_type": "TOP_15",
+      "country_code": "FRO",
+      "country_short": "Faroe Islands",
+      "region": "Europe & Central Asia",
+      "latest_year": 2017,
+      "latest_pct": 97.58,
+      "rank_num": 15
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "PRK",
+      "country_short": "North Korea",
+      "region": "East Asia & Pacific",
+      "latest_year": 2004,
+      "latest_pct": 0.0,
+      "rank_num": 1
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "SSD",
+      "country_short": "South Sudan",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2019,
+      "latest_pct": 6.67,
+      "rank_num": 2
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "BDI",
+      "country_short": "Burundi",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2024,
+      "latest_pct": 8.6,
+      "rank_num": 3
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "UGA",
+      "country_short": "Uganda",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2024,
+      "latest_pct": 8.95,
+      "rank_num": 4
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "TCD",
+      "country_short": "Chad",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2024,
+      "latest_pct": 12.63,
+      "rank_num": 5
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "CAF",
+      "country_short": "CAR",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2024,
+      "latest_pct": 13.78,
+      "rank_num": 6
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "ERI",
+      "country_short": "Eritrea",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2020,
+      "latest_pct": 14.35,
+      "rank_num": 7
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "NER",
+      "country_short": "Niger",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2024,
+      "latest_pct": 15.56,
+      "rank_num": 8
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "AFG",
+      "country_short": "Afghanistan",
+      "region": "South Asia",
+      "latest_year": 2024,
+      "latest_pct": 16.09,
+      "rank_num": 9
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "YEM",
+      "country_short": "Yemen",
+      "region": "Middle East & North Africa",
+      "latest_year": 2019,
+      "latest_pct": 17.49,
+      "rank_num": 10
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "TKM",
+      "country_short": "Turkmenistan",
+      "region": "Europe & Central Asia",
+      "latest_year": 2016,
+      "latest_pct": 17.99,
+      "rank_num": 11
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "SDN",
+      "country_short": "Sudan",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2017,
+      "latest_pct": 18.6,
+      "rank_num": 12
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "MDG",
+      "country_short": "Madagascar",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2024,
+      "latest_pct": 18.68,
+      "rank_num": 13
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "PNG",
+      "country_short": "Papua New Guinea",
+      "region": "East Asia & Pacific",
+      "latest_year": 2024,
+      "latest_pct": 18.81,
+      "rank_num": 14
+    },
+    {
+      "group_type": "BOTTOM_15",
+      "country_code": "MWI",
+      "country_short": "Malawi",
+      "region": "Sub-Saharan Africa",
+      "latest_year": 2024,
+      "latest_pct": 18.96,
+      "rank_num": 15
+    }
+  ],
+  "fastest_25yr_improvers": [
+    {
+      "country_code": "SAU",
+      "country_short": "Saudi Arabia",
+      "region": "Middle East & North Africa",
+      "pct_2000": 2.21,
+      "pct_2024": 100.0,
+      "gain_pp": 97.79,
+      "implied_cagr_pct": 17.21,
+      "gain_rank": 1
+    },
+    {
+      "country_code": "BHR",
+      "country_short": "Bahrain",
+      "region": "Middle East & North Africa",
+      "pct_2000": 6.15,
+      "pct_2024": 100.0,
+      "gain_pp": 93.85,
+      "implied_cagr_pct": 12.32,
+      "gain_rank": 2
+    },
+    {
+      "country_code": "QAT",
+      "country_short": "Qatar",
+      "region": "Middle East & North Africa",
+      "pct_2000": 4.86,
+      "pct_2024": 98.09,
+      "gain_pp": 93.22,
+      "implied_cagr_pct": 13.33,
+      "gain_rank": 3
+    },
+    {
+      "country_code": "KWT",
+      "country_short": "Kuwait",
+      "region": "Middle East & North Africa",
+      "pct_2000": 6.73,
+      "pct_2024": 99.75,
+      "gain_pp": 93.02,
+      "implied_cagr_pct": 11.89,
+      "gain_rank": 4
+    },
+    {
+      "country_code": "JOR",
+      "country_short": "Jordan",
+      "region": "Middle East & North Africa",
+      "pct_2000": 2.62,
+      "pct_2024": 95.62,
+      "gain_pp": 93.0,
+      "implied_cagr_pct": 16.16,
+      "gain_rank": 5
+    },
+    {
+      "country_code": "KAZ",
+      "country_short": "Kazakhstan",
+      "region": "Europe & Central Asia",
+      "pct_2000": 0.67,
+      "pct_2024": 93.39,
+      "gain_pp": 92.72,
+      "implied_cagr_pct": 22.85,
+      "gain_rank": 6
+    },
+    {
+      "country_code": "BLR",
+      "country_short": "Belarus",
+      "region": "Europe & Central Asia",
+      "pct_2000": 1.86,
+      "pct_2024": 94.26,
+      "gain_pp": 92.4,
+      "implied_cagr_pct": 17.77,
+      "gain_rank": 7
+    },
+    {
+      "country_code": "RUS",
+      "country_short": "Russia",
+      "region": "Europe & Central Asia",
+      "pct_2000": 1.98,
+      "pct_2024": 94.36,
+      "gain_pp": 92.39,
+      "implied_cagr_pct": 17.48,
+      "gain_rank": 8
+    },
+    {
+      "country_code": "OMN",
+      "country_short": "Oman",
+      "region": "Middle East & North Africa",
+      "pct_2000": 3.52,
+      "pct_2024": 95.25,
+      "gain_pp": 91.73,
+      "implied_cagr_pct": 14.73,
+      "gain_rank": 9
+    },
+    {
+      "country_code": "MKD",
+      "country_short": "North Macedonia",
+      "region": "Europe & Central Asia",
+      "pct_2000": 2.49,
+      "pct_2024": 93.6,
+      "gain_pp": 91.11,
+      "implied_cagr_pct": 16.32,
+      "gain_rank": 10
+    },
+    {
+      "country_code": "KGZ",
+      "country_short": "Kyrgyzstan",
+      "region": "Europe & Central Asia",
+      "pct_2000": 1.04,
+      "pct_2024": 92.03,
+      "gain_pp": 90.99,
+      "implied_cagr_pct": 20.53,
+      "gain_rank": 11
+    },
+    {
+      "country_code": "BTN",
+      "country_short": "Bhutan",
+      "region": "South Asia",
+      "pct_2000": 0.4,
+      "pct_2024": 91.28,
+      "gain_pp": 90.88,
+      "implied_cagr_pct": 25.38,
+      "gain_rank": 12
+    },
+    {
+      "country_code": "MAR",
+      "country_short": "Morocco",
+      "region": "Middle East & North Africa",
+      "pct_2000": 0.69,
+      "pct_2024": 91.18,
+      "gain_pp": 90.49,
+      "implied_cagr_pct": 22.54,
+      "gain_rank": 13
+    },
+    {
+      "country_code": "AZE",
+      "country_short": "Azerbaijan",
+      "region": "Europe & Central Asia",
+      "pct_2000": 0.15,
+      "pct_2024": 90.44,
+      "gain_pp": 90.29,
+      "implied_cagr_pct": 30.65,
+      "gain_rank": 14
+    },
+    {
+      "country_code": "CHN",
+      "country_short": "China",
+      "region": "East Asia & Pacific",
+      "pct_2000": 1.78,
+      "pct_2024": 92.0,
+      "gain_pp": 90.22,
+      "implied_cagr_pct": 17.88,
+      "gain_rank": 15
+    },
+    {
+      "country_code": "UZB",
+      "country_short": "Uzbekistan",
+      "region": "Europe & Central Asia",
+      "pct_2000": 0.48,
+      "pct_2024": 89.51,
+      "gain_pp": 89.02,
+      "implied_cagr_pct": 24.29,
+      "gain_rank": 16
+    },
+    {
+      "country_code": "ROU",
+      "country_short": "Romania",
+      "region": "Europe & Central Asia",
+      "pct_2000": 3.61,
+      "pct_2024": 91.29,
+      "gain_pp": 87.68,
+      "implied_cagr_pct": 14.4,
+      "gain_rank": 17
+    },
+    {
+      "country_code": "KIR",
+      "country_short": "Kiribati",
+      "region": "East Asia & Pacific",
+      "pct_2000": 1.79,
+      "pct_2024": 89.44,
+      "gain_pp": 87.66,
+      "implied_cagr_pct": 17.71,
+      "gain_rank": 18
+    },
+    {
+      "country_code": "BRN",
+      "country_short": "Brunei",
+      "region": "East Asia & Pacific",
+      "pct_2000": 9.0,
+      "pct_2024": 96.3,
+      "gain_pp": 87.3,
+      "implied_cagr_pct": 10.38,
+      "gain_rank": 19
+    },
+    {
+      "country_code": "DOM",
+      "country_short": "Dominican Republic",
+      "region": "Latin America & Caribbean",
+      "pct_2000": 3.7,
+      "pct_2024": 91.0,
+      "gain_pp": 87.3,
+      "implied_cagr_pct": 14.27,
+      "gain_rank": 20
+    }
+  ],
+  "covid_acceleration_ranking": [
+    {
+      "country_code": "GHA",
+      "country_short": "Ghana",
+      "region": "Sub-Saharan Africa",
+      "pre_covid_pp_yr": -7.91,
+      "covid_pp_yr": 23.26,
+      "acceleration_pp_yr": 31.17
+    },
+    {
+      "country_code": "PHL",
+      "country_short": "Philippines",
+      "region": "East Asia & Pacific",
+      "pre_covid_pp_yr": 0.71,
+      "covid_pp_yr": 11.94,
+      "acceleration_pp_yr": 11.23
+    },
+    {
+      "country_code": "BOL",
+      "country_short": "Bolivia",
+      "region": "Latin America & Caribbean",
+      "pre_covid_pp_yr": 1.82,
+      "covid_pp_yr": 9.25,
+      "acceleration_pp_yr": 7.43
+    },
+    {
+      "country_code": "TJK",
+      "country_short": "Tajikistan",
+      "region": "Europe & Central Asia",
+      "pre_covid_pp_yr": 0.36,
+      "covid_pp_yr": 7.01,
+      "acceleration_pp_yr": 6.65
+    },
+    {
+      "country_code": "JOR",
+      "country_short": "Jordan",
+      "region": "Middle East & North Africa",
+      "pre_covid_pp_yr": 2.79,
+      "covid_pp_yr": 7.96,
+      "acceleration_pp_yr": 5.17
+    },
+    {
+      "country_code": "ARM",
+      "country_short": "Armenia",
+      "region": "Europe & Central Asia",
+      "pre_covid_pp_yr": 0.9,
+      "covid_pp_yr": 6.03,
+      "acceleration_pp_yr": 5.13
+    },
+    {
+      "country_code": "KIR",
+      "country_short": "Kiribati",
+      "region": "East Asia & Pacific",
+      "pre_covid_pp_yr": 8.24,
+      "covid_pp_yr": 12.65,
+      "acceleration_pp_yr": 4.41
+    },
+    {
+      "country_code": "LIE",
+      "country_short": "Liechtenstein",
+      "region": "Europe & Central Asia",
+      "pre_covid_pp_yr": -3.2,
+      "covid_pp_yr": 1.21,
+      "acceleration_pp_yr": 4.41
+    },
+    {
+      "country_code": "MYS",
+      "country_short": "Malaysia",
+      "region": "East Asia & Pacific",
+      "pre_covid_pp_yr": 2.02,
+      "covid_pp_yr": 6.28,
+      "acceleration_pp_yr": 4.26
+    },
+    {
+      "country_code": "IND",
+      "country_short": "India",
+      "region": "South Asia",
+      "pre_covid_pp_yr": 5.66,
+      "covid_pp_yr": 9.87,
+      "acceleration_pp_yr": 4.21
+    },
+    {
+      "country_code": "DZA",
+      "country_short": "Algeria",
+      "region": "Middle East & North Africa",
+      "pre_covid_pp_yr": 4.05,
+      "covid_pp_yr": 8.21,
+      "acceleration_pp_yr": 4.16
+    },
+    {
+      "country_code": "CIV",
+      "country_short": "Cote d'Ivoire",
+      "region": "Sub-Saharan Africa",
+      "pre_covid_pp_yr": -3.78,
+      "covid_pp_yr": -0.17,
+      "acceleration_pp_yr": 3.61
+    },
+    {
+      "country_code": "MNE",
+      "country_short": "Montenegro",
+      "region": "Europe & Central Asia",
+      "pre_covid_pp_yr": 1.1,
+      "covid_pp_yr": 4.37,
+      "acceleration_pp_yr": 3.27
+    },
+    {
+      "country_code": "ECU",
+      "country_short": "Ecuador",
+      "region": "Latin America & Caribbean",
+      "pre_covid_pp_yr": 1.7,
+      "covid_pp_yr": 4.96,
+      "acceleration_pp_yr": 3.26
+    },
+    {
+      "country_code": "MRT",
+      "country_short": "Mauritania",
+      "region": "Sub-Saharan Africa",
+      "pre_covid_pp_yr": 2.04,
+      "covid_pp_yr": 5.27,
+      "acceleration_pp_yr": 3.23
+    },
+    {
+      "country_code": "COG",
+      "country_short": "Congo Rep.",
+      "region": "Sub-Saharan Africa",
+      "pre_covid_pp_yr": 3.73,
+      "covid_pp_yr": 6.96,
+      "acceleration_pp_yr": 3.22
+    },
+    {
+      "country_code": "COM",
+      "country_short": "Comoros",
+      "region": "Sub-Saharan Africa",
+      "pre_covid_pp_yr": 3.95,
+      "covid_pp_yr": 7.15,
+      "acceleration_pp_yr": 3.2
+    },
+    {
+      "country_code": "SMR",
+      "country_short": "San Marino",
+      "region": "Europe & Central Asia",
+      "pre_covid_pp_yr": 3.83,
+      "covid_pp_yr": 6.91,
+      "acceleration_pp_yr": 3.08
+    },
+    {
+      "country_code": "BEN",
+      "country_short": "Benin",
+      "region": "Sub-Saharan Africa",
+      "pre_covid_pp_yr": 0.9,
+      "covid_pp_yr": 3.85,
+      "acceleration_pp_yr": 2.95
+    },
+    {
+      "country_code": "LKA",
+      "country_short": "Sri Lanka",
+      "region": "South Asia",
+      "pre_covid_pp_yr": 3.47,
+      "covid_pp_yr": 6.22,
+      "acceleration_pp_yr": 2.74
+    }
+  ],
+  "digital_divide_quartiles_by_decade": [
+    {
+      "year": 2000,
+      "quartile": 1,
+      "n_countries": 49,
+      "min_pct": 0.0,
+      "mean_pct": 0.13,
+      "max_pct": 0.32
+    },
+    {
+      "year": 2000,
+      "quartile": 2,
+      "n_countries": 49,
+      "min_pct": 0.4,
+      "mean_pct": 1.12,
+      "max_pct": 2.21
+    },
+    {
+      "year": 2000,
+      "quartile": 3,
+      "n_countries": 49,
+      "min_pct": 2.43,
+      "mean_pct": 5.36,
+      "max_pct": 9.43
+    },
+    {
+      "year": 2000,
+      "quartile": 4,
+      "n_countries": 49,
+      "min_pct": 9.78,
+      "mean_pct": 28.33,
+      "max_pct": 52.0
+    },
+    {
+      "year": 2010,
+      "quartile": 1,
+      "n_countries": 51,
+      "min_pct": 0.25,
+      "mean_pct": 3.8,
+      "max_pct": 8.0
+    },
+    {
+      "year": 2010,
+      "quartile": 2,
+      "n_countries": 50,
+      "min_pct": 8.0,
+      "mean_pct": 18.42,
+      "max_pct": 30.65
+    },
+    {
+      "year": 2010,
+      "quartile": 3,
+      "n_countries": 50,
+      "min_pct": 31.05,
+      "mean_pct": 42.08,
+      "max_pct": 55.0
+    },
+    {
+      "year": 2010,
+      "quartile": 4,
+      "n_countries": 50,
+      "min_pct": 55.2,
+      "mean_pct": 73.73,
+      "max_pct": 93.39
+    },
+    {
+      "year": 2019,
+      "quartile": 1,
+      "n_countries": 47,
+      "min_pct": 2.73,
+      "mean_pct": 20.19,
+      "max_pct": 36.54
+    },
+    {
+      "year": 2019,
+      "quartile": 2,
+      "n_countries": 47,
+      "min_pct": 37.97,
+      "mean_pct": 54.22,
+      "max_pct": 67.85
+    },
+    {
+      "year": 2019,
+      "quartile": 3,
+      "n_countries": 47,
+      "min_pct": 67.95,
+      "mean_pct": 74.56,
+      "max_pct": 82.64
+    },
+    {
+      "year": 2019,
+      "quartile": 4,
+      "n_countries": 47,
+      "min_pct": 82.79,
+      "mean_pct": 90.97,
+      "max_pct": 99.7
+    },
+    {
+      "year": 2024,
+      "quartile": 1,
+      "n_countries": 46,
+      "min_pct": 8.6,
+      "mean_pct": 35.63,
+      "max_pct": 60.22
+    },
+    {
+      "year": 2024,
+      "quartile": 2,
+      "n_countries": 45,
+      "min_pct": 61.4,
+      "mean_pct": 73.16,
+      "max_pct": 82.44
+    },
+    {
+      "year": 2024,
+      "quartile": 3,
+      "n_countries": 45,
+      "min_pct": 82.47,
+      "mean_pct": 87.62,
+      "max_pct": 92.0
+    },
+    {
+      "year": 2024,
+      "quartile": 4,
+      "n_countries": 45,
+      "min_pct": 92.03,
+      "mean_pct": 95.98,
+      "max_pct": 100.0
+    }
+  ],
+  "arab_world_leaderboard": [
+    {
+      "country_code": "ARE",
+      "country_short": "UAE",
+      "arab_subregion": "GCC",
+      "latest_year": 2024,
+      "latest_pct": 100.0,
+      "vs_global_mean_pp": 29.42,
+      "arab_rank": 1
+    },
+    {
+      "country_code": "BHR",
+      "country_short": "Bahrain",
+      "arab_subregion": "GCC",
+      "latest_year": 2024,
+      "latest_pct": 100.0,
+      "vs_global_mean_pp": 29.42,
+      "arab_rank": 1
+    },
+    {
+      "country_code": "SAU",
+      "country_short": "Saudi Arabia",
+      "arab_subregion": "GCC",
+      "latest_year": 2024,
+      "latest_pct": 100.0,
+      "vs_global_mean_pp": 29.42,
+      "arab_rank": 1
+    },
+    {
+      "country_code": "KWT",
+      "country_short": "Kuwait",
+      "arab_subregion": "GCC",
+      "latest_year": 2024,
+      "latest_pct": 99.75,
+      "vs_global_mean_pp": 29.17,
+      "arab_rank": 4
+    },
+    {
+      "country_code": "QAT",
+      "country_short": "Qatar",
+      "arab_subregion": "GCC",
+      "latest_year": 2024,
+      "latest_pct": 98.09,
+      "vs_global_mean_pp": 27.51,
+      "arab_rank": 5
+    },
+    {
+      "country_code": "JOR",
+      "country_short": "Jordan",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 95.62,
+      "vs_global_mean_pp": 25.05,
+      "arab_rank": 6
+    },
+    {
+      "country_code": "OMN",
+      "country_short": "Oman",
+      "arab_subregion": "GCC",
+      "latest_year": 2024,
+      "latest_pct": 95.25,
+      "vs_global_mean_pp": 24.68,
+      "arab_rank": 7
+    },
+    {
+      "country_code": "MAR",
+      "country_short": "Morocco",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 91.18,
+      "vs_global_mean_pp": 20.61,
+      "arab_rank": 8
+    },
+    {
+      "country_code": "PSE",
+      "country_short": "Palestine",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2023,
+      "latest_pct": 86.64,
+      "vs_global_mean_pp": 16.06,
+      "arab_rank": 9
+    },
+    {
+      "country_code": "LBY",
+      "country_short": "Libya",
+      "arab_subregion": "Conflict-Affected",
+      "latest_year": 2024,
+      "latest_pct": 81.95,
+      "vs_global_mean_pp": 11.38,
+      "arab_rank": 10
+    },
+    {
+      "country_code": "IRQ",
+      "country_short": "Iraq",
+      "arab_subregion": "Conflict-Affected",
+      "latest_year": 2024,
+      "latest_pct": 81.47,
+      "vs_global_mean_pp": 10.9,
+      "arab_rank": 11
+    },
+    {
+      "country_code": "LBN",
+      "country_short": "Lebanon",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 80.63,
+      "vs_global_mean_pp": 10.06,
+      "arab_rank": 12
+    },
+    {
+      "country_code": "DZA",
+      "country_short": "Algeria",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 77.42,
+      "vs_global_mean_pp": 6.84,
+      "arab_rank": 13
+    },
+    {
+      "country_code": "TUN",
+      "country_short": "Tunisia",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 76.5,
+      "vs_global_mean_pp": 5.92,
+      "arab_rank": 14
+    },
+    {
+      "country_code": "EGY",
+      "country_short": "Egypt",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 74.65,
+      "vs_global_mean_pp": 4.07,
+      "arab_rank": 15
+    },
+    {
+      "country_code": "DJI",
+      "country_short": "Djibouti",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 65.3,
+      "vs_global_mean_pp": -5.28,
+      "arab_rank": 16
+    },
+    {
+      "country_code": "MRT",
+      "country_short": "Mauritania",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 45.78,
+      "vs_global_mean_pp": -24.8,
+      "arab_rank": 17
+    },
+    {
+      "country_code": "SYR",
+      "country_short": "Syria",
+      "arab_subregion": "Conflict-Affected",
+      "latest_year": 2018,
+      "latest_pct": 33.77,
+      "vs_global_mean_pp": -36.81,
+      "arab_rank": 18
+    },
+    {
+      "country_code": "COM",
+      "country_short": "Comoros",
+      "arab_subregion": "North Africa & Levant",
+      "latest_year": 2024,
+      "latest_pct": 32.52,
+      "vs_global_mean_pp": -38.06,
+      "arab_rank": 19
+    },
+    {
+      "country_code": "SOM",
+      "country_short": "Somalia",
+      "arab_subregion": "Conflict-Affected",
+      "latest_year": 2024,
+      "latest_pct": 27.94,
+      "vs_global_mean_pp": -42.64,
+      "arab_rank": 20
+    },
+    {
+      "country_code": "SDN",
+      "country_short": "Sudan",
+      "arab_subregion": "Conflict-Affected",
+      "latest_year": 2017,
+      "latest_pct": 18.6,
+      "vs_global_mean_pp": -51.98,
+      "arab_rank": 21
+    },
+    {
+      "country_code": "YEM",
+      "country_short": "Yemen",
+      "arab_subregion": "Conflict-Affected",
+      "latest_year": 2019,
+      "latest_pct": 17.49,
+      "vs_global_mean_pp": -53.08,
+      "arab_rank": 22
+    }
+  ],
+  "adoption_tier_migration_2000_to_latest": [
+    {
+      "tier_2000": "Advancing (50-80%)",
+      "latest_tier": "Mature (>=80%)",
+      "n_countries": 2
+    },
+    {
+      "tier_2000": "Emerging (20-50%)",
+      "latest_tier": "Advancing (50-80%)",
+      "n_countries": 1
+    },
+    {
+      "tier_2000": "Emerging (20-50%)",
+      "latest_tier": "Mature (>=80%)",
+      "n_countries": 28
+    },
+    {
+      "tier_2000": "Nascent (<20%)",
+      "latest_tier": "Advancing (50-80%)",
+      "n_countries": 46
+    },
+    {
+      "tier_2000": "Nascent (<20%)",
+      "latest_tier": "Emerging (20-50%)",
+      "n_countries": 32
+    },
+    {
+      "tier_2000": "Nascent (<20%)",
+      "latest_tier": "Mature (>=80%)",
+      "n_countries": 73
+    },
+    {
+      "tier_2000": "Nascent (<20%)",
+      "latest_tier": "Nascent (<20%)",
+      "n_countries": 14
+    }
+  ],
+  "largest_yoy_shocks_and_jumps": [
+    {
+      "country_code": "GHA",
+      "country": "Ghana",
+      "region": "Sub-Saharan Africa",
+      "year": 2020,
+      "prev_pct": 22.07,
+      "curr_pct": 62.52,
+      "yoy_pp": 40.44,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "KHM",
+      "country": "Cambodia",
+      "region": "East Asia & Pacific",
+      "year": 2018,
+      "prev_pct": 32.9,
+      "curr_pct": 65.0,
+      "yoy_pp": 32.1,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "ISL",
+      "country": "Iceland",
+      "region": "Europe & Central Asia",
+      "year": 2002,
+      "prev_pct": 49.39,
+      "curr_pct": 79.12,
+      "yoy_pp": 29.73,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "MDA",
+      "country": "Moldova",
+      "region": "Europe & Central Asia",
+      "year": 2014,
+      "prev_pct": 37.44,
+      "curr_pct": 67.0,
+      "yoy_pp": 29.56,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "CIV",
+      "country": "Cote d'Ivoire",
+      "region": "Sub-Saharan Africa",
+      "year": 2015,
+      "prev_pct": 10.0,
+      "curr_pct": 38.44,
+      "yoy_pp": 28.44,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "SVK",
+      "country": "Slovak Republic",
+      "region": "Europe & Central Asia",
+      "year": 2002,
+      "prev_pct": 12.53,
+      "curr_pct": 40.14,
+      "yoy_pp": 27.61,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "KHM",
+      "country": "Cambodia",
+      "region": "East Asia & Pacific",
+      "year": 2016,
+      "prev_pct": 6.43,
+      "curr_pct": 32.4,
+      "yoy_pp": 25.97,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "DJI",
+      "country": "Djibouti",
+      "region": "Middle East & North Africa",
+      "year": 2017,
+      "prev_pct": 30.8,
+      "curr_pct": 55.68,
+      "yoy_pp": 24.88,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "LBY",
+      "country": "Libya",
+      "region": "Middle East & North Africa",
+      "year": 2019,
+      "prev_pct": 47.5,
+      "curr_pct": 71.4,
+      "yoy_pp": 23.9,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "MNG",
+      "country": "Mongolia",
+      "region": "East Asia & Pacific",
+      "year": 2018,
+      "prev_pct": 23.71,
+      "curr_pct": 47.13,
+      "yoy_pp": 23.42,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "VEN",
+      "country": "Venezuela, RB",
+      "region": "Latin America & Caribbean",
+      "year": 2020,
+      "prev_pct": 49.05,
+      "curr_pct": 72.44,
+      "yoy_pp": 23.39,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "GBR",
+      "country": "United Kingdom",
+      "region": "Europe & Central Asia",
+      "year": 2002,
+      "prev_pct": 33.48,
+      "curr_pct": 56.48,
+      "yoy_pp": 23.0,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "BHR",
+      "country": "Bahrain",
+      "region": "Middle East & North Africa",
+      "year": 2011,
+      "prev_pct": 55.0,
+      "curr_pct": 77.0,
+      "yoy_pp": 22.0,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "BHS",
+      "country": "Bahamas, The",
+      "region": "Latin America & Caribbean",
+      "year": 2011,
+      "prev_pct": 43.0,
+      "curr_pct": 65.0,
+      "yoy_pp": 22.0,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "AND",
+      "country": "Andorra",
+      "region": "Europe & Central Asia",
+      "year": 2007,
+      "prev_pct": 48.94,
+      "curr_pct": 70.87,
+      "yoy_pp": 21.93,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "DNK",
+      "country": "Denmark",
+      "region": "Europe & Central Asia",
+      "year": 2002,
+      "prev_pct": 42.96,
+      "curr_pct": 64.25,
+      "yoy_pp": 21.29,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "MNE",
+      "country": "Montenegro",
+      "region": "Europe & Central Asia",
+      "year": 2012,
+      "prev_pct": 35.61,
+      "curr_pct": 56.84,
+      "yoy_pp": 21.23,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "ABW",
+      "country": "Aruba",
+      "region": "Latin America & Caribbean",
+      "year": 2008,
+      "prev_pct": 30.9,
+      "curr_pct": 52.0,
+      "yoy_pp": 21.1,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "PRI",
+      "country": "Puerto Rico (US)",
+      "region": "Latin America & Caribbean",
+      "year": 2012,
+      "prev_pct": 48.0,
+      "curr_pct": 69.0,
+      "yoy_pp": 21.0,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "GHA",
+      "country": "Ghana",
+      "region": "Sub-Saharan Africa",
+      "year": 2019,
+      "prev_pct": 43.0,
+      "curr_pct": 22.07,
+      "yoy_pp": -20.93,
+      "shock_type": "DROP"
+    },
+    {
+      "country_code": "ISR",
+      "country": "Israel",
+      "region": "Middle East & North Africa",
+      "year": 2007,
+      "prev_pct": 27.88,
+      "curr_pct": 48.13,
+      "yoy_pp": 20.25,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "GNQ",
+      "country": "Equatorial Guinea",
+      "region": "Sub-Saharan Africa",
+      "year": 2019,
+      "prev_pct": 29.4,
+      "curr_pct": 49.13,
+      "yoy_pp": 19.73,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "ESP",
+      "country": "Spain",
+      "region": "Europe & Central Asia",
+      "year": 2003,
+      "prev_pct": 20.39,
+      "curr_pct": 39.93,
+      "yoy_pp": 19.54,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "FIN",
+      "country": "Finland",
+      "region": "Europe & Central Asia",
+      "year": 2002,
+      "prev_pct": 43.11,
+      "curr_pct": 62.43,
+      "yoy_pp": 19.32,
+      "shock_type": "JUMP"
+    },
+    {
+      "country_code": "MAR",
+      "country": "Morocco",
+      "region": "Middle East & North Africa",
+      "year": 2019,
+      "prev_pct": 64.8,
+      "curr_pct": 84.12,
+      "yoy_pp": 19.32,
+      "shock_type": "JUMP"
+    }
+  ],
+  "data_completeness_audit": [
+    {
+      "country_code": "CUW",
+      "country_short": "Curacao",
+      "region": "Latin America & Caribbean",
+      "first_year": 2016,
+      "latest_year": 2017,
+      "years_reported": 2,
+      "missing_years_count": 23,
+      "completeness_pct": 8.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "XKX",
+      "country_short": "Kosovo",
+      "region": "Europe & Central Asia",
+      "first_year": 2017,
+      "latest_year": 2018,
+      "years_reported": 2,
+      "missing_years_count": 23,
+      "completeness_pct": 8.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "PRK",
+      "country_short": "North Korea",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2004,
+      "years_reported": 5,
+      "missing_years_count": 20,
+      "completeness_pct": 20.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "PLW",
+      "country_short": "Palau",
+      "region": "East Asia & Pacific",
+      "first_year": 2002,
+      "latest_year": 2024,
+      "years_reported": 6,
+      "missing_years_count": 19,
+      "completeness_pct": 24.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "VGB",
+      "country_short": "British Virgin Islands",
+      "region": "Latin America & Caribbean",
+      "first_year": 2002,
+      "latest_year": 2017,
+      "years_reported": 7,
+      "missing_years_count": 18,
+      "completeness_pct": 28.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "SSD",
+      "country_short": "South Sudan",
+      "region": "Sub-Saharan Africa",
+      "first_year": 2012,
+      "latest_year": 2019,
+      "years_reported": 8,
+      "missing_years_count": 17,
+      "completeness_pct": 32.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "SDN",
+      "country_short": "Sudan",
+      "region": "Sub-Saharan Africa",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 9,
+      "missing_years_count": 16,
+      "completeness_pct": 36.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "NRU",
+      "country_short": "Naoero",
+      "region": "East Asia & Pacific",
+      "first_year": 2001,
+      "latest_year": 2024,
+      "years_reported": 9,
+      "missing_years_count": 16,
+      "completeness_pct": 36.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "CYM",
+      "country_short": "Cayman Islands",
+      "region": "Latin America & Caribbean",
+      "first_year": 2005,
+      "latest_year": 2017,
+      "years_reported": 13,
+      "missing_years_count": 12,
+      "completeness_pct": 52.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "GIB",
+      "country_short": "Gibraltar",
+      "region": "Europe & Central Asia",
+      "first_year": 2000,
+      "latest_year": 2016,
+      "years_reported": 14,
+      "missing_years_count": 11,
+      "completeness_pct": 56.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "WSM",
+      "country_short": "Samoa",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2014,
+      "years_reported": 15,
+      "missing_years_count": 10,
+      "completeness_pct": 60.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "VUT",
+      "country_short": "Vanuatu",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2015,
+      "years_reported": 16,
+      "missing_years_count": 9,
+      "completeness_pct": 64.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "TKM",
+      "country_short": "Turkmenistan",
+      "region": "Europe & Central Asia",
+      "first_year": 2000,
+      "latest_year": 2016,
+      "years_reported": 17,
+      "missing_years_count": 8,
+      "completeness_pct": 68.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "NCL",
+      "country_short": "New Caledonia",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 17,
+      "missing_years_count": 8,
+      "completeness_pct": 68.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "ERI",
+      "country_short": "Eritrea",
+      "region": "Sub-Saharan Africa",
+      "first_year": 2000,
+      "latest_year": 2020,
+      "years_reported": 17,
+      "missing_years_count": 8,
+      "completeness_pct": 68.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "ABW",
+      "country_short": "Aruba",
+      "region": "Latin America & Caribbean",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "BMU",
+      "country_short": "Bermuda",
+      "region": "North America",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "FRO",
+      "country_short": "Faroe Islands",
+      "region": "Europe & Central Asia",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "PYF",
+      "country_short": "French Polynesia",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "GRL",
+      "country_short": "Greenland",
+      "region": "Europe & Central Asia",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "GUM",
+      "country_short": "Guam",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "TUV",
+      "country_short": "Tuvalu",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "VIR",
+      "country_short": "Virgin Islands (U.S.)",
+      "region": "Latin America & Caribbean",
+      "first_year": 2000,
+      "latest_year": 2017,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "YEM",
+      "country_short": "Yemen",
+      "region": "Middle East & North Africa",
+      "first_year": 2000,
+      "latest_year": 2019,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "TLS",
+      "country_short": "Timor-Leste",
+      "region": "East Asia & Pacific",
+      "first_year": 2002,
+      "latest_year": 2021,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "SMR",
+      "country_short": "San Marino",
+      "region": "Europe & Central Asia",
+      "first_year": 2000,
+      "latest_year": 2024,
+      "years_reported": 18,
+      "missing_years_count": 7,
+      "completeness_pct": 72.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "SYR",
+      "country_short": "Syria",
+      "region": "Middle East & North Africa",
+      "first_year": 2000,
+      "latest_year": 2018,
+      "years_reported": 19,
+      "missing_years_count": 6,
+      "completeness_pct": 76.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "MMR",
+      "country_short": "Myanmar",
+      "region": "East Asia & Pacific",
+      "first_year": 2001,
+      "latest_year": 2020,
+      "years_reported": 20,
+      "missing_years_count": 5,
+      "completeness_pct": 80.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "ZMB",
+      "country_short": "Zambia",
+      "region": "Sub-Saharan Africa",
+      "first_year": 2000,
+      "latest_year": 2022,
+      "years_reported": 20,
+      "missing_years_count": 5,
+      "completeness_pct": 80.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "SUR",
+      "country_short": "Suriname",
+      "region": "Latin America & Caribbean",
+      "first_year": 2000,
+      "latest_year": 2023,
+      "years_reported": 21,
+      "missing_years_count": 4,
+      "completeness_pct": 84.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "MNE",
+      "country_short": "Montenegro",
+      "region": "Europe & Central Asia",
+      "first_year": 2004,
+      "latest_year": 2024,
+      "years_reported": 21,
+      "missing_years_count": 4,
+      "completeness_pct": 84.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "PAK",
+      "country_short": "Pakistan",
+      "region": "South Asia",
+      "first_year": 2001,
+      "latest_year": 2024,
+      "years_reported": 21,
+      "missing_years_count": 4,
+      "completeness_pct": 84.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "SRB",
+      "country_short": "Serbia",
+      "region": "Europe & Central Asia",
+      "first_year": 2004,
+      "latest_year": 2024,
+      "years_reported": 21,
+      "missing_years_count": 4,
+      "completeness_pct": 84.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "PRI",
+      "country_short": "Puerto Rico",
+      "region": "Latin America & Caribbean",
+      "first_year": 2000,
+      "latest_year": 2022,
+      "years_reported": 22,
+      "missing_years_count": 3,
+      "completeness_pct": 88.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "AUS",
+      "country_short": "Australia",
+      "region": "East Asia & Pacific",
+      "first_year": 2000,
+      "latest_year": 2024,
+      "years_reported": 22,
+      "missing_years_count": 3,
+      "completeness_pct": 88.0,
+      "balanced_panel": 1
+    },
+    {
+      "country_code": "BLR",
+      "country_short": "Belarus",
+      "region": "Europe & Central Asia",
+      "first_year": 2000,
+      "latest_year": 2024,
+      "years_reported": 22,
+      "missing_years_count": 3,
+      "completeness_pct": 88.0,
+      "balanced_panel": 1
+    },
+    {
+      "country_code": "SOM",
+      "country_short": "Somalia",
+      "region": "Sub-Saharan Africa",
+      "first_year": 2000,
+      "latest_year": 2024,
+      "years_reported": 22,
+      "missing_years_count": 3,
+      "completeness_pct": 88.0,
+      "balanced_panel": 1
+    },
+    {
+      "country_code": "PSE",
+      "country_short": "Palestine",
+      "region": "Middle East & North Africa",
+      "first_year": 2000,
+      "latest_year": 2023,
+      "years_reported": 23,
+      "missing_years_count": 2,
+      "completeness_pct": 92.0,
+      "balanced_panel": 0
+    },
+    {
+      "country_code": "AZE",
+      "country_short": "Azerbaijan",
+      "region": "Europe & Central Asia",
+      "first_year": 2000,
+      "latest_year": 2024,
+      "years_reported": 23,
+      "missing_years_count": 2,
+      "completeness_pct": 92.0,
+      "balanced_panel": 1
+    },
+    {
+      "country_code": "BLZ",
+      "country_short": "Belize",
+      "region": "Latin America & Caribbean",
+      "first_year": 2000,
+      "latest_year": 2024,
+      "years_reported": 23,
+      "missing_years_count": 2,
+      "completeness_pct": 92.0,
+      "balanced_panel": 1
+    }
+  ]
+}

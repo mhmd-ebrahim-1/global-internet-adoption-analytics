@@ -1,0 +1,60 @@
+table Fact_Anomalies
+	lineageTag: 4ae5cbed-07aa-4e5f-be30-6557bb570a4e
+
+	column country_code
+		dataType: string
+		lineageTag: 2834edcc-1b7e-4a7d-9ae8-0fd52b1a2ac2
+		summarizeBy: none
+		sourceColumn: country_code
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 1852eb78-1eb6-41df-ac22-339fda6f9bed
+		summarizeBy: none
+		sourceColumn: year
+
+	column prev_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 16cb71aa-8095-4b94-85f2-b2c78efaa6f8
+		summarizeBy: none
+		sourceColumn: prev_pct
+
+	column curr_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 82ff7d58-8fa3-419e-84c3-bbbfd6f2c6d5
+		summarizeBy: none
+		sourceColumn: curr_pct
+
+	column yoy_change_pp
+		dataType: double
+		formatString: 0.00
+		lineageTag: 74aa1091-f173-4337-8194-b2f68b1a47fe
+		summarizeBy: none
+		sourceColumn: yoy_change_pp
+
+	column anomaly_type
+		dataType: string
+		lineageTag: 41b67e56-7c77-4a33-ae96-16f9f5c7e9e4
+		summarizeBy: none
+		sourceColumn: anomaly_type
+
+	column severity
+		dataType: string
+		lineageTag: 024fc625-73ac-4f95-b819-76a709154c36
+		summarizeBy: none
+		sourceColumn: severity
+
+	partition Fact_Anomalies = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Downloads\wb-internet-analysis\data\processed\anomalies_drops.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    SelectedCols = Table.SelectColumns(PromotedHeaders, {"country_code", "year", "prev_pct", "curr_pct", "yoy_change_pp", "anomaly_type", "severity"}),
+				    ChangedType = Table.TransformColumnTypes(SelectedCols, {{"country_code", type text}, {"year", Int64.Type}, {"prev_pct", type number}, {"curr_pct", type number}, {"yoy_change_pp", type number}, {"anomaly_type", type text}, {"severity", type text}}, "en-US")
+				in
+				    ChangedType
+

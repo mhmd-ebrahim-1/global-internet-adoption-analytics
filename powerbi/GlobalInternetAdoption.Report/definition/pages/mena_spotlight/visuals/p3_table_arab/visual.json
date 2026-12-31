@@ -1,0 +1,177 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "p3_table_arab",
+  "position": {
+    "x": 588,
+    "y": 460,
+    "z": 11,
+    "height": 244,
+    "width": 676,
+    "tabOrder": 11
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "country_short"
+                }
+              },
+              "queryRef": "Dim_Country.country_short",
+              "nativeQueryRef": "country_short",
+              "displayName": "Economy"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "arab_subregion"
+                }
+              },
+              "queryRef": "Dim_Country.arab_subregion",
+              "nativeQueryRef": "arab_subregion",
+              "displayName": "Subregion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "baseline_2000_pct"
+                }
+              },
+              "queryRef": "Dim_Country.baseline_2000_pct",
+              "nativeQueryRef": "baseline_2000_pct",
+              "displayName": "2000 %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "latest_pct"
+                }
+              },
+              "queryRef": "Dim_Country.latest_pct",
+              "nativeQueryRef": "latest_pct",
+              "displayName": "Latest %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "total_gain_pp"
+                }
+              },
+              "queryRef": "Dim_Country.total_gain_pp",
+              "nativeQueryRef": "total_gain_pp",
+              "displayName": "Gain (pp)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "forecast_2030_pct"
+                }
+              },
+              "queryRef": "Dim_Country.forecast_2030_pct",
+              "nativeQueryRef": "forecast_2030_pct",
+              "displayName": "2030 Fcst %"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Country"
+                    }
+                  },
+                  "Property": "archetype"
+                }
+              },
+              "queryRef": "Dim_Country.archetype",
+              "nativeQueryRef": "archetype",
+              "displayName": "Archetype"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Arab World Country Scorecard'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

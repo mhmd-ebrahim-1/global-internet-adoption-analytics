@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "GlobalInternetAdoption"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bc9ce126-b2ea-44c2-8668-63b5c0ba0db7"
+  }
+}

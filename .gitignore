@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+outputs/excel/_lo_check/
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf
+*.tmp
+.DS_Store
+Thumbs.db

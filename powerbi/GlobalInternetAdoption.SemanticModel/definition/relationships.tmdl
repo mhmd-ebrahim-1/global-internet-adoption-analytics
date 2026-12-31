@@ -1,0 +1,29 @@
+relationship r_adoption_country
+	fromColumn: Fact_Internet_Adoption.country_code
+	toColumn: Dim_Country.country_code
+
+relationship r_adoption_year
+	fromColumn: Fact_Internet_Adoption.year
+	toColumn: Dim_Year.year
+
+relationship r_forecast_country
+	fromColumn: Fact_Forecasts_2030.country_code
+	toColumn: Dim_Country.country_code
+
+relationship r_forecast_year
+	fromColumn: Fact_Forecasts_2030.year
+	toColumn: Dim_Year.year
+
+relationship r_anomaly_country
+	fromColumn: Fact_Anomalies.country_code
+	toColumn: Dim_Country.country_code
+
+relationship r_anomaly_year
+	fromColumn: Fact_Anomalies.year
+	toColumn: Dim_Year.year
+
+relationship b6860c74-e538-4cfe-994c-ff191e9490e8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dim_Year.date_key
+	toColumn: LocalDateTable_442ecf50-4726-413b-b5ac-5472d2a0a7d4.Date
+

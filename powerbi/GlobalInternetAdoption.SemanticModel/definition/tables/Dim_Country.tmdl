@@ -1,0 +1,209 @@
+table Dim_Country
+	lineageTag: c5853158-d5f4-439b-aedc-fab7ff983313
+
+	column country_code
+		dataType: string
+		isKey
+		lineageTag: a89deb4a-c3da-49f1-a26a-7dfe139822a2
+		summarizeBy: none
+		sourceColumn: country_code
+
+	column country
+		dataType: string
+		lineageTag: 4fbbe512-96fd-4306-be84-dca591424281
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: country
+
+	column country_short
+		dataType: string
+		lineageTag: 8655a7c3-1c6d-4676-aa7e-ddf679488d58
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: country_short
+
+	column region
+		dataType: string
+		lineageTag: 58fc9b74-6e97-4d57-b411-6103d5c5c381
+		summarizeBy: none
+		sourceColumn: region
+
+	column is_arab_world
+		dataType: int64
+		formatString: 0
+		lineageTag: a3e5ce1f-46fe-4cd7-b938-deeeb348ae95
+		summarizeBy: none
+		sourceColumn: is_arab_world
+
+	column arab_world_label
+		dataType: string
+		lineageTag: 11fa9ef2-d9d9-49e3-9fa6-0c29ea576480
+		summarizeBy: none
+		sourceColumn: arab_world_label
+
+	column arab_subregion
+		dataType: string
+		lineageTag: a443cd55-9695-4b30-930f-b376153cf3fe
+		summarizeBy: none
+		sourceColumn: arab_subregion
+
+	column balanced_panel
+		dataType: int64
+		formatString: 0
+		lineageTag: 1315f13c-3f1a-4cd5-a73d-c8a6606d0d7d
+		summarizeBy: none
+		sourceColumn: balanced_panel
+
+	column balanced_panel_label
+		dataType: string
+		lineageTag: b5052441-e53f-48be-b717-3830aad9a142
+		summarizeBy: none
+		sourceColumn: balanced_panel_label
+
+	column is_stale
+		dataType: int64
+		formatString: 0
+		lineageTag: 2471a1ae-b197-4a49-8311-4c69d0ed8833
+		summarizeBy: none
+		sourceColumn: is_stale
+
+	column first_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d5f2b6b-fd07-4101-bbaf-b1e943796225
+		summarizeBy: none
+		sourceColumn: first_year
+
+	column latest_year
+		dataType: int64
+		formatString: 0
+		lineageTag: d428b848-bf6b-4ea0-b5da-43f8229dac0b
+		summarizeBy: none
+		sourceColumn: latest_year
+
+	column years_reported
+		dataType: int64
+		formatString: 0
+		lineageTag: 6028102a-aa80-42d6-98fd-c56764886db9
+		summarizeBy: none
+		sourceColumn: years_reported
+
+	column missing_years_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 33f1637f-0f24-4702-87d4-78d039395a2d
+		summarizeBy: none
+		sourceColumn: missing_years_count
+
+	column completeness_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: e4207beb-8a32-4b03-960c-2490b45e6e6e
+		summarizeBy: none
+		sourceColumn: completeness_pct
+
+	column baseline_2000_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 7e033873-0143-4c09-b05f-74341e50dfd2
+		summarizeBy: none
+		sourceColumn: baseline_2000_pct
+
+	column val_2010_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: d7a91029-6242-473f-bed2-17798efb38ce
+		summarizeBy: none
+		sourceColumn: val_2010_pct
+
+	column val_2017_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 98fb3bd5-4c3e-4182-8e9a-37c85d08a681
+		summarizeBy: none
+		sourceColumn: val_2017_pct
+
+	column val_2019_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 91f23fbb-b2e0-4533-b252-3662f6efaa1b
+		summarizeBy: none
+		sourceColumn: val_2019_pct
+
+	column val_2021_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 0b741397-f637-44a1-8aee-f0e4329eec83
+		summarizeBy: none
+		sourceColumn: val_2021_pct
+
+	column latest_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 696cb95b-65a2-40a7-962d-5f1df3ff2070
+		summarizeBy: none
+		sourceColumn: latest_pct
+
+	column total_gain_pp
+		dataType: double
+		formatString: 0.0
+		lineageTag: fcdbd7b6-8b5c-425a-8200-ac156a0239e4
+		summarizeBy: none
+		sourceColumn: total_gain_pp
+
+	column covid_velocity_pp_yr
+		dataType: double
+		formatString: 0.00
+		lineageTag: 3f25e486-eef9-4ba4-8fcf-5c7c12b14edc
+		summarizeBy: none
+		sourceColumn: covid_velocity_pp_yr
+
+	column pre_covid_velocity_pp_yr
+		dataType: double
+		formatString: 0.00
+		lineageTag: 968a18ec-be58-4c72-98d6-cbc6d4eddf6e
+		summarizeBy: none
+		sourceColumn: pre_covid_velocity_pp_yr
+
+	column adoption_tier_latest
+		dataType: string
+		lineageTag: 5c2ff287-f4bf-4246-9cd4-f1a2982ada4a
+		summarizeBy: none
+		sourceColumn: adoption_tier_latest
+
+	column archetype
+		dataType: string
+		lineageTag: f6037c37-51c9-4671-954d-d9931f2a7b1a
+		summarizeBy: none
+		sourceColumn: archetype
+
+	column forecast_2030_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 82ff98a0-513b-4b7f-9ad5-01aa50b7955a
+		summarizeBy: none
+		sourceColumn: forecast_2030_pct
+
+	column forecast_model
+		dataType: string
+		lineageTag: 8402ae58-4a14-4dc0-b9e7-09cb26cc8df3
+		summarizeBy: none
+		sourceColumn: forecast_model
+
+	column forecast_r2
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4070b4e4-9557-487c-97c6-3b60508d7a91
+		summarizeBy: none
+		sourceColumn: forecast_r2
+
+	partition Dim_Country = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Downloads\wb-internet-analysis\data\processed\country_summary.csv"), [Delimiter=",", Columns=29, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"country_code", type text}, {"country", type text}, {"country_short", type text}, {"region", type text}, {"is_arab_world", Int64.Type}, {"arab_world_label", type text}, {"arab_subregion", type text}, {"balanced_panel", Int64.Type}, {"balanced_panel_label", type text}, {"is_stale", Int64.Type}, {"first_year", Int64.Type}, {"latest_year", Int64.Type}, {"years_reported", Int64.Type}, {"missing_years_count", Int64.Type}, {"completeness_pct", type number}, {"baseline_2000_pct", type number}, {"val_2010_pct", type number}, {"val_2017_pct", type number}, {"val_2019_pct", type number}, {"val_2021_pct", type number}, {"latest_pct", type number}, {"total_gain_pp", type number}, {"covid_velocity_pp_yr", type number}, {"pre_covid_velocity_pp_yr", type number}, {"adoption_tier_latest", type text}, {"archetype", type text}, {"forecast_2030_pct", type number}, {"forecast_model", type text}, {"forecast_r2", type number}}, "en-US")
+				in
+				    ChangedType
+

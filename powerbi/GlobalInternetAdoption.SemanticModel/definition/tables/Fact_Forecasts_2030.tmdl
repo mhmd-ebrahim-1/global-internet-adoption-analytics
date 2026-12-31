@@ -1,0 +1,53 @@
+table Fact_Forecasts_2030
+	lineageTag: 83da3678-b156-4733-9e17-fc5a16cc0443
+
+	column country_code
+		dataType: string
+		lineageTag: a416e2df-3ca7-46b4-aa0d-943565355573
+		summarizeBy: none
+		sourceColumn: country_code
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: a2f29bc3-5d8e-45ab-af33-671ec38c7171
+		summarizeBy: none
+		sourceColumn: year
+
+	column forecast_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: ac342dcd-090d-46cd-88a8-85c0a1d7243b
+		summarizeBy: none
+		sourceColumn: forecast_pct
+
+	column lower_90_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 8f19348e-2ab1-4f09-b341-26908fbed6fd
+		summarizeBy: none
+		sourceColumn: lower_90_pct
+
+	column upper_90_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3cd8122e-5807-4f5e-8310-0067903095de
+		summarizeBy: none
+		sourceColumn: upper_90_pct
+
+	column model_used
+		dataType: string
+		lineageTag: 2b946256-025f-4770-8aba-58ac8550a181
+		summarizeBy: none
+		sourceColumn: model_used
+
+	partition Fact_Forecasts_2030 = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Downloads\wb-internet-analysis\data\processed\forecasts_countries_2025_2030.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"country_code", type text}, {"year", Int64.Type}, {"forecast_pct", type number}, {"lower_90_pct", type number}, {"upper_90_pct", type number}, {"model_used", type text}}, "en-US")
+				in
+				    ChangedType
+

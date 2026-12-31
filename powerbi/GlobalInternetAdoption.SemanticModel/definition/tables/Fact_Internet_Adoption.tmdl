@@ -1,0 +1,54 @@
+table Fact_Internet_Adoption
+	lineageTag: 8bb0c008-b9a5-4e99-9418-e299b4438a0d
+
+	column country_code
+		dataType: string
+		lineageTag: 21cad565-108d-480d-8143-bbb4c212866d
+		summarizeBy: none
+		sourceColumn: country_code
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f5565f7-2981-4744-bc94-33fbaa7cc1b6
+		summarizeBy: none
+		sourceColumn: year
+
+	column internet_users_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 648918e1-dd1b-401a-8a31-d6bfdb09c2db
+		summarizeBy: none
+		sourceColumn: internet_users_pct
+
+	column yoy_change_pp
+		dataType: double
+		formatString: 0.00
+		lineageTag: a0535149-3f39-4406-b2ee-0fdcb5152fbb
+		summarizeBy: none
+		sourceColumn: yoy_change_pp
+
+	column rolling_3yr_mean
+		dataType: double
+		formatString: 0.0
+		lineageTag: acac1932-a56f-47e8-8918-cc71a373be3e
+		summarizeBy: none
+		sourceColumn: rolling_3yr_mean
+
+	column adoption_tier
+		dataType: string
+		lineageTag: 47bb35cb-9600-4277-b473-55c9c3a9495f
+		summarizeBy: none
+		sourceColumn: adoption_tier
+
+	partition Fact_Internet_Adoption = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Downloads\wb-internet-analysis\data\processed\internet_enriched.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    SelectedCols = Table.SelectColumns(PromotedHeaders, {"country_code", "year", "internet_users_pct", "yoy_change_pp", "rolling_3yr_mean", "adoption_tier"}),
+				    ChangedType = Table.TransformColumnTypes(SelectedCols, {{"country_code", type text}, {"year", Int64.Type}, {"internet_users_pct", type number}, {"yoy_change_pp", type number}, {"rolling_3yr_mean", type number}, {"adoption_tier", type text}}, "en-US")
+				in
+				    ChangedType
+

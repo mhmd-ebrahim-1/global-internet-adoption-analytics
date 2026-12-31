@@ -1,0 +1,62 @@
+table Dim_Year
+	lineageTag: b8b0bac6-5a14-4352-9a57-d9958d845147
+
+	column year
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 8bb5ecb2-4523-4adc-a498-d5b0fac251eb
+		summarizeBy: none
+		sourceColumn: year
+
+	column date_key
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 8e492489-2a28-49e2-a37a-4602eb7b1ee9
+		summarizeBy: none
+		sourceColumn: date_key
+
+		variation Variation
+			isDefault
+			relationship: b6860c74-e538-4cfe-994c-ff191e9490e8
+			defaultHierarchy: LocalDateTable_442ecf50-4726-413b-b5ac-5472d2a0a7d4.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column decade
+		dataType: string
+		lineageTag: 26cae37e-2b04-4818-8d07-3943603c3b16
+		summarizeBy: none
+		sourceColumn: decade
+
+	column era
+		dataType: string
+		lineageTag: 6a5968f4-5c84-4801-92f2-03d5cd5c46be
+		summarizeBy: none
+		sourceColumn: era
+
+	column is_forecast_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 31abbebb-ab70-4a02-81b9-a113958f3612
+		summarizeBy: sum
+		sourceColumn: is_forecast_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column period_type
+		dataType: string
+		lineageTag: facc8866-58ea-4083-b8a0-413c9a2fa86f
+		summarizeBy: none
+		sourceColumn: period_type
+
+	partition Dim_Year = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Downloads\wb-internet-analysis\data\processed\dim_year.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"year", Int64.Type}, {"date_key", type date}, {"decade", type text}, {"era", type text}, {"is_forecast_year", Int64.Type}, {"period_type", type text}}, "en-US")
+				in
+				    ChangedType
+
